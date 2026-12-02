@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de productos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h2>Sistema de Productos</h2>
+        <button id="btnSalir" class="rojo">
+            Cerrar sesión
+        </button>
+    </header>
+
+    <main class="contenedor">
+
+        <h2 id="tituloFormulario">Registrar producto</h2>
+
+        <form id="productoForm" novalidate>
+            <input type="hidden" id="productoId">
+
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre">
+
+            <label for="precio">Precio</label>
+            <input type="number" id="precio" step="0.01">
+
+            <label for="cantidad">Cantidad</label>
+            <input type="number" id="cantidad">
+
+            <div class="acciones">
+                <button type="submit" id="btnGuardar">
+                    Guardar
+                </button>
+
+                <button type="button" id="btnCancelar" class="gris">
+                    Cancelar
+                </button>
+            </div>
+
+            <p id="mensajeProducto"></p>
+        </form>
+
+        <hr>
+
+        <h2>Listado de productos</h2>
+
+        <label for="buscar">Buscar producto</label>
+
+        <input type="text" id="buscar"
+            placeholder="Buscar producto por nombre">
+        <p id="mensajeLista"></p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Precio</th>
+                    <th>Cantidad</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="tablaProductos"></tbody>
+        </table>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

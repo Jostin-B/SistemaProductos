@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear cuenta</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="pagina-login">
+
+    <div class="login">
+        <h2>Crear cuenta</h2>
+
+        <form id="registroForm" novalidate>
+
+            <label for="nuevoUsuario">Usuario</label>
+            <input type="text" id="nuevoUsuario" maxlength="30">
+
+            <label for="nuevaContrasena">Contraseña</label>
+            <input type="password" id="nuevaContrasena" maxlength="30">
+
+            <label for="confirmarContrasena">Confirmar contraseña</label>
+            <input type="password" id="confirmarContrasena" maxlength="30">
+
+            <button type="submit" id="btnRegistro">
+                Registrarse
+            </button>
+
+            <p id="mensajeRegistro"></p>
+
+        </form>
+
+        <p>¿Ya tienes una cuenta?</p>
+        <a href="index.html">Iniciar sesión</a>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

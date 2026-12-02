@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="pagina-login">
+
+    <div class="login">
+        <h2>Sistema de Productos</h2>
+
+        <form id="loginForm" novalidate>
+
+            <label for="usuario">Usuario</label>
+            <input type="text" id="usuario" maxlength="30">
+
+            <label for="contrasena">Contraseña</label>
+            <input type="password" id="contrasena" maxlength="30">
+
+            <button type="submit" id="btnLogin">
+                Iniciar sesión
+            </button>
+
+            <p id="mensaje"></p>
+
+        </form>
+
+        <p>¿No tienes una cuenta?</p>
+        <a href="registro.html">Crear cuenta</a>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
